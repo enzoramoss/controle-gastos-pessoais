@@ -1,0 +1,16 @@
+{
+  "name": "controle-gastos-pessoais",
+  "version": "1.0.0",
+  "description": "Sistema de controle de gastos pessoais com testes automatizados e pipeline CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --verbose"
+  },
+  "keywords": ["gastos", "controle-financeiro", "ci-cd", "jest"],
+  "author": "enzoramoss",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
